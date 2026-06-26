@@ -1,0 +1,5 @@
+#Tutto il repo — fallback
+*                     @org/team-global
+/progetto1/           @org/team-1
+/progetto2/           @org/team-2
+/progetto3/           @org/team-1 @org/team-2
